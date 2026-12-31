@@ -6,7 +6,7 @@
   <title>Page not found | OrphanConnect</title>
   <meta name="description" content="That page is not on the Orphan Connect site.">
   <link rel="canonical" href="https://orphanconnect.org/404">
-  <meta name="theme-color" content="#241c16">
+  <meta name="theme-color" content="#17110e">
   <meta property="og:title" content="Page not found | OrphanConnect">
   <meta property="og:description" content="That page is not on the Orphan Connect site.">
   <meta property="og:type" content="website">
@@ -34,18 +34,23 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/">
-        <img src="/assets/img/logo.webp" width="90" height="96" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
-        <span class="sr-only">Orphan Connect</span>
+        <img src="/assets/img/logo.webp" width="176" height="192" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
+        <span class="brand-text">Orphan Connect<small>Online learning for children</small></span>
       </a>
-      <a class="donate" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
         <ul>
           <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/about">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
+        <a class="header-cta" href="/get-involved">Get Involved</a>
       </nav>
     </div>
   </header>
@@ -57,18 +62,19 @@
         <p>That page is not on the Orphan Connect site. The address may have changed, or the link may be mistyped.</p>
         <div class="actions">
           <a class="button" href="/">Back to home</a>
-          <a class="button button-secondary" href="/contact">Contact</a>
+          <a class="button button-secondary" href="/online-learning">Online Learning</a>
         </div>
       </div>
     </section>
-
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="eyebrow">Orphan Connect</p>
-        <p>A Christian nonprofit in Centreville, VA, serving orphaned and vulnerable children.</p>
-        <a class="button" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
+        <div class="footer-brand">
+          <img src="/assets/img/logo.webp" width="176" height="192" alt="">
+          <p class="eyebrow">Orphan Connect</p>
+        </div>
+        <p>A Christian nonprofit in Centreville, VA, bringing web-based education and the love of God to orphaned and vulnerable children.</p>
       </div>
       <div class="footer-contact">
         <p>Centreville, VA</p>
@@ -78,7 +84,8 @@
       <nav aria-label="Footer">
         <ul class="footer-nav">
           <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/about">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
@@ -89,5 +96,6 @@
       <p class="fine-print">© 2026 OrphanConnect</p>
     </div>
   </footer>
+  <script src="/assets/js/nav.js" defer></script>
 </body>
 </html>
