@@ -2,7 +2,7 @@
 
 Static website for [OrphanConnect](https://orphanconnect.org/), a Christian nonprofit in Centreville, Virginia. The pages are plain HTML, CSS, and a small navigation script. There is no build step and no application server.
 
-The site’s central theme is web-based education for orphaned and vulnerable children: satellite internet, a wireless network, laptops and tablets, and web content for English and mathematics.
+The site’s central theme is web-based education for orphaned and vulnerable children: satellite internet, a wireless network, laptops and tablets, and free self-paced online lessons, including English and mathematics.
 
 ## Edit the site
 
@@ -27,7 +27,7 @@ Keep these facts as they are unless the organization decides otherwise:
 - Location: **Centreville, VA** only. Do not publish a street address, ZIP code, or map of a home address.
 - Do not add Donate buttons, giving pages, sponsorship asks, donation amounts, or payment links unless the organization asks for fundraising content again.
 
-Yellow highlighted text in square brackets, such as `[Add number of children served]`, is a placeholder. Replace it with a confirmed fact, or remove the sentence if the fact will not be published.
+Do not publish a statistic, name, place, partner, testimonial, or child’s story unless the organization has confirmed it.
 
 After changing the JSON-LD script text, recompute its CSP hash or the browser will block the inline script. From the repository root:
 
