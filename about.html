@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About Us | OrphanConnect</title>
-  <meta name="description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, driven by progressive ideas, bold actions, and a strong foundation of support.">
+  <title>Our Story | OrphanConnect</title>
+  <meta name="description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, bringing God's love and web-based education to orphaned and vulnerable children.">
   <link rel="canonical" href="https://orphanconnect.org/about">
-  <meta name="theme-color" content="#241c16">
-  <meta property="og:title" content="About Us | OrphanConnect">
-  <meta property="og:description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, driven by progressive ideas, bold actions, and a strong foundation of support.">
+  <meta name="theme-color" content="#17110e">
+  <meta property="og:title" content="Our Story | OrphanConnect">
+  <meta property="og:description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, bringing God's love and web-based education to orphaned and vulnerable children.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://orphanconnect.org/about">
   <meta property="og:image" content="https://orphanconnect.org/assets/img/og.jpg">
@@ -18,13 +18,15 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="OrphanConnect">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About Us | OrphanConnect">
-  <meta name="twitter:description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, driven by progressive ideas, bold actions, and a strong foundation of support.">
+  <meta name="twitter:title" content="Our Story | OrphanConnect">
+  <meta name="twitter:description" content="Established in 2000, Orphan Connect is a Christian nonprofit in Centreville, Virginia, bringing God's love and web-based education to orphaned and vulnerable children.">
   <meta name="twitter:image" content="https://orphanconnect.org/assets/img/og.jpg">
   <meta name="twitter:image:alt" content="OrphanConnect logo: children's hands circling the globe against a sunset">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"OrphanConnect","url":"https://orphanconnect.org/","email":"dcho@orphanconnect.org","telephone":"+1-703-881-8486","address":{"@type":"PostalAddress","addressLocality":"Centreville","addressRegion":"VA"}}</script>
 </head>
@@ -33,43 +35,106 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/">
-        <img src="/assets/img/logo.webp" width="90" height="96" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
-        <span class="sr-only">Orphan Connect</span>
+        <img src="/assets/img/logo.webp" width="176" height="192" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
+        <span class="brand-text">Orphan Connect<small>Online learning for children</small></span>
       </a>
-      <a class="donate" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
         <ul>
           <li><a href="/">Home</a></li>
-          <li><a href="/about" aria-current="page">About</a></li>
+          <li><a href="/about" aria-current="page">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
+        <a class="header-cta" href="/get-involved">Get Involved</a>
       </nav>
     </div>
   </header>
+
   <main id="main" tabindex="-1">
-    <section class="hero">
-      <div class="wrap split">
-        <div class="prose">
-          <p class="eyebrow">About us</p>
-          <h1>About Us</h1>
-          <p>Dealing with the challenges of today requires problem-solvers who bring different perspectives and are willing to take risks. Orphan Connect emerged out of a pursuit to inspire and support the community, and a desire for actions to speak louder than words. Established in 2000, we’re an organization driven by progressive ideas, bold actions, and a strong foundation of support. <a href="/contact">Contact us</a> to learn more and <a href="/get-involved">get involved</a>.</p>
-        </div>
-        <figure class="frame frame-intrinsic">
-      <img src="/assets/img/about-child.webp" width="241" height="194" alt="A child standing beside a tree trunk" loading="lazy" decoding="async">
-      <figcaption>A child beside a tree</figcaption>
-    </figure>
+    <section class="page-hero">
+      <div class="page-hero-media">
+        <img src="/assets/img/gallery-10.webp" width="910" height="592" alt="A smiling child in a pink hooded shirt looks back toward the camera" fetchpriority="high" decoding="async">
+      </div>
+      <div class="wrap page-hero-copy">
+        <p class="eyebrow">Our Story</p>
+        <h1>Who we are</h1>
+        <p class="lede">A Christian nonprofit, established in 2000, serving orphaned and vulnerable children from Centreville, VA.</p>
       </div>
     </section>
 
+    <section class="section">
+      <div class="wrap split">
+        <div class="prose">
+          <p class="eyebrow">Since 2000</p>
+          <h2>Actions that serve children</h2>
+          <p>Dealing with the challenges of today requires problem-solvers who bring different perspectives and are willing to take risks. Orphan Connect emerged out of a pursuit to inspire and support the community, and a desire for actions to speak louder than words. Established in 2000, we’re an organization driven by progressive ideas, bold actions, and a strong foundation of support.</p>
+          <p>Founding story: <span class="placeholder">[Add founding story details beyond established in 2000]</span></p>
+          <p>Leadership: <span class="placeholder">[Add leadership names and roles]</span></p>
+        </div>
+        <figure class="frame">
+          <img src="/assets/img/gallery-02.webp" width="824" height="638" alt="Two children stand close together outdoors, one with an arm around the other" loading="lazy" decoding="async">
+          <figcaption>Two children standing close together</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="wrap split image-end">
+        <div class="prose">
+          <p class="eyebrow">Mission</p>
+          <h2>God’s love, and a chance to learn</h2>
+          <p>The mission of Orphan Connect is to provide abundant love of God to orphaned and vulnerable children by equipping each child for a fulfilling, independent Christian life in their community. We restore hope for orphaned and vulnerable children so that every child will experience God’s love and know Jesus as Savior.</p>
+          <p>We also provide web-based education to orphaned and vulnerable children. We build a network via the satellite to provide Internet access and use the wireless network and laptop computers and tablets for each child to learn English and mathematics to overcome any disadvantages caused by missing parents and severe poverty.</p>
+          <div class="actions">
+            <a class="button" href="/online-learning">How online learning works</a>
+          </div>
+        </div>
+        <figure class="frame">
+          <img src="/assets/img/gallery-11.webp" width="960" height="624" alt="Two children look up at the camera while sitting on gravel" loading="lazy" decoding="async">
+          <figcaption>Two children looking up at the camera</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section faith">
+      <div class="wrap">
+        <p class="eyebrow">Core values</p>
+        <h2>Helping the least of these</h2>
+        <blockquote>
+          <p>Jesus says, “For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me… Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me.”</p>
+          <cite>Matthew 25</cite>
+        </blockquote>
+        <p>Orphan Connect is specifically focused on ministry to orphans and vulnerable children. Our aim is to provide holistic care and ministry addressing the spiritual, physical, economic, and educational needs of those we serve. Bringing hope to the least of these is the calling we feel has been placed upon us as an organization.</p>
+        <p>Physical and economic programs: <span class="placeholder">[Add specific physical and economic programs, if offered beyond education and spiritual care]</span></p>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <div class="wrap">
+        <p class="eyebrow">Next</p>
+        <h2>See how children learn online</h2>
+        <div class="actions">
+          <a class="button button-light" href="/online-learning">Online Learning</a>
+          <a class="button button-ghost" href="/contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="eyebrow">Orphan Connect</p>
-        <p>A Christian nonprofit in Centreville, VA, serving orphaned and vulnerable children.</p>
-        <a class="button" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
+        <div class="footer-brand">
+          <img src="/assets/img/logo.webp" width="176" height="192" alt="">
+          <p class="eyebrow">Orphan Connect</p>
+        </div>
+        <p>A Christian nonprofit in Centreville, VA, bringing web-based education and the love of God to orphaned and vulnerable children.</p>
       </div>
       <div class="footer-contact">
         <p>Centreville, VA</p>
@@ -79,7 +144,8 @@
       <nav aria-label="Footer">
         <ul class="footer-nav">
           <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/about">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
@@ -90,5 +156,6 @@
       <p class="fine-print">© 2026 OrphanConnect</p>
     </div>
   </footer>
+  <script src="/assets/js/nav.js" defer></script>
 </body>
 </html>

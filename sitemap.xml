@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://orphanconnect.org/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://orphanconnect.org/about</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://orphanconnect.org/online-learning</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://orphanconnect.org/gallery</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://orphanconnect.org/get-involved</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://orphanconnect.org/contact</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Make a Difference Today | OrphanConnect</title>
-  <meta name="description" content="Orphan Connect provides the love of God and web-based education to orphaned and vulnerable children, equipping each child for a fulfilling, independent Christian life.">
+  <title>Online Education for Children | OrphanConnect</title>
+  <meta name="description" content="Orphan Connect brings free web-based education in English and mathematics to orphaned and vulnerable children through satellite internet, wireless networks, laptops, and tablets.">
   <link rel="canonical" href="https://orphanconnect.org/">
-  <meta name="theme-color" content="#241c16">
-  <meta property="og:title" content="Make a Difference Today | OrphanConnect">
-  <meta property="og:description" content="Orphan Connect provides the love of God and web-based education to orphaned and vulnerable children, equipping each child for a fulfilling, independent Christian life.">
+  <meta name="theme-color" content="#17110e">
+  <meta property="og:title" content="Online Education for Children | OrphanConnect">
+  <meta property="og:description" content="Orphan Connect brings free web-based education in English and mathematics to orphaned and vulnerable children through satellite internet, wireless networks, laptops, and tablets.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://orphanconnect.org/">
   <meta property="og:image" content="https://orphanconnect.org/assets/img/og.jpg">
@@ -18,13 +18,16 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="OrphanConnect">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Make a Difference Today | OrphanConnect">
-  <meta name="twitter:description" content="Orphan Connect provides the love of God and web-based education to orphaned and vulnerable children, equipping each child for a fulfilling, independent Christian life.">
+  <meta name="twitter:title" content="Online Education for Children | OrphanConnect">
+  <meta name="twitter:description" content="Orphan Connect brings free web-based education in English and mathematics to orphaned and vulnerable children through satellite internet, wireless networks, laptops, and tablets.">
   <meta name="twitter:image" content="https://orphanconnect.org/assets/img/og.jpg">
   <meta name="twitter:image:alt" content="OrphanConnect logo: children's hands circling the globe against a sunset">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/img/home-tablets.webp" as="image">
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"OrphanConnect","url":"https://orphanconnect.org/","email":"dcho@orphanconnect.org","telephone":"+1-703-881-8486","address":{"@type":"PostalAddress","addressLocality":"Centreville","addressRegion":"VA"}}</script>
 </head>
@@ -33,138 +36,275 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="/">
-        <img src="/assets/img/logo.webp" width="90" height="96" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
-        <span class="sr-only">Orphan Connect</span>
+        <img src="/assets/img/logo.webp" width="176" height="192" alt="OrphanConnect logo: children's hands circling the globe against a sunset">
+        <span class="brand-text">Orphan Connect<small>Online learning for children</small></span>
       </a>
-      <a class="donate" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
-      <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
         <ul>
           <li><a href="/" aria-current="page">Home</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/about">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
+        <a class="header-cta" href="/get-involved">Get Involved</a>
       </nav>
     </div>
   </header>
+
   <main id="main" tabindex="-1">
-    <div class="banner">
-      <figure class="frame banner-figure">
-      <img src="/assets/img/hero-sunset.webp" width="1280" height="276" alt="Silhouettes of people with their arms raised, standing together on a hill at sunset" loading="eager" decoding="async" fetchpriority="high">
-    </figure>
-    </div>
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Centreville, VA</p>
-          <h1>Make a Difference Today</h1>
-          <div class="actions">
-            <a class="button" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
-            <a class="button button-secondary" href="/get-involved">Get Involved</a>
-          </div>
+      <div class="hero-media">
+        <img src="/assets/img/home-tablets.webp" width="1200" height="1098" alt="Children using tablet computers together at a wooden table" fetchpriority="high" decoding="async">
+      </div>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Web-based education</p>
+        <h1>Learning that reaches children online</h1>
+        <p class="lede">Orphan Connect brings free internet-based education in English and mathematics to orphaned and vulnerable children, so they can learn even in remote places.</p>
+        <div class="actions">
+          <a class="button button-light" href="/online-learning">How learning works</a>
+          <a class="button button-ghost" href="/get-involved">Get Involved</a>
         </div>
-        <figure class="frame">
-      <img src="/assets/img/home-two-children.webp" width="1280" height="1298" alt="Two smiling children with their arms around each other" loading="eager" decoding="async">
-      <figcaption>Two children with their arms around each other</figcaption>
-    </figure>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap split split-top">
-        <div class="prose">
-          <h2>Who We Are</h2>
-          <p>The mission of Orphan Connect is to provide abundant love of God to orphaned and vulnerable children by equipping each child for a fulfilling, independent Christian life in their community. We restore hope for orphaned and vulnerable children so that every child will experience God’s love and know Jesus as Savior.</p>
-          <p>We also provide web-based education to orphaned and vulnerable children. We build a network via the satellite to provide Internet access and use the wireless network and laptop computers and tablets for each child to learn English and mathematics to overcome any disadvantages caused by missing parents and severe poverty.</p>
-        </div>
-        <figure class="frame">
-      <img src="/assets/img/home-child-outdoors.webp" width="1280" height="1214" alt="A young child standing outdoors near wooden posts and broad-leaf plants" loading="lazy" decoding="async">
-      <figcaption>A child standing outdoors</figcaption>
-    </figure>
-      </div>
-    </section>
-    <section class="section section-sand">
-      <div class="wrap split image-end">
-        <div class="prose">
-          <h2>What We Do</h2>
-          <h3>Provide Web-Based Training</h3>
-          <ul class="steps">
-            <li>Install High-speed, low latency broadband internet via Satellites</li>
-            <li>Provide Web Content for English &amp; Mathematics</li>
-            <li>Install Robust Wireless Local Area Network</li>
-            <li>Provide Laptops &amp; Tablets.</li>
-          </ul>
-          <p>Orphan Connect aims to connect orphans and vulnerable children all over the world with free web-based education. Many children around the world do not have access to learning because of lacking resources and a connection to the Internet. Orphan Connect exists to change that.</p>
-        </div>
-        <figure class="frame">
-      <img src="/assets/img/home-satellites.webp" width="600" height="512" alt="Illustration of satellites orbiting the Earth" loading="lazy" decoding="async">
-      <figcaption>Satellites orbiting the Earth</figcaption>
-    </figure>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap">
-        <h3>The Technology</h3>
-        <p class="lede"><strong>One Remote Place at a Time</strong></p>
-        <p>The main barrier to the effective use of teaching materials is the technology (for example, poor access, slower downloading) rather than the design of the learning materials themselves. It is vital that teachers and children need expert help with technical issues in the planning, design, and delivery of web-based learning programs. Orphan Connect provides the best-in-class technology for orphans in remote locations to be able to learn and have a dream for the future.</p>
-        <div class="pair">
-          <figure class="frame">
-      <img src="/assets/img/home-tablets.webp" width="1200" height="1098" alt="Children using tablet computers together at a wooden table" loading="lazy" decoding="async">
-      <figcaption>Children using tablets together</figcaption>
-    </figure>
-          <figure class="frame">
-      <img src="/assets/img/home-meal.webp" width="687" height="764" alt="Children gathered around a large bowl, sharing a meal" loading="lazy" decoding="async">
-      <figcaption>Children sharing a meal</figcaption>
-    </figure>
-        </div>
-      </div>
-    </section>
-    <section class="section section-paper">
-      <div class="wrap split">
-        <div class="prose">
-          <h3>Core Values</h3>
-          <p class="lede"><strong>Helping The Community</strong></p>
-          <blockquote>
-            <p>Jesus says, “For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me… Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me.”</p>
-          </blockquote>
-          <p>Orphan Connect specifically focused on ministry to orphans and vulnerable children. Our aim is to provide holistic care and ministry addressing the spiritual, physical, economic, and educational needs of those we serve. Bringing Hope to the least of these is the calling we feel has been placed upon us as an organization, and it is in this segment of people to whom we are committed to serving.</p>
-        </div>
-        <figure class="frame">
-      <div class="frame-dark">
-        <img src="/assets/img/home-volunteer.webp" width="1280" height="892" alt="Graphic that reads Volunteer above three raised hands" loading="lazy" decoding="async">
-      </div>
-      <figcaption>Volunteer</figcaption>
-    </figure>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap">
-        <h2>Contact</h2>
-        <h3>Orphan Connect</h3>
-        <dl class="contact-card">
-          <div>
-            <dt>Location</dt>
-            <dd>Centreville, VA</dd>
-          </div>
-          <div>
-            <dt>Email</dt>
-            <dd><a href="mailto:dcho@orphanconnect.org">dcho@orphanconnect.org</a></dd>
-          </div>
-          <div>
-            <dt>Phone</dt>
-            <dd><a href="tel:+17038818486">703-881-8486</a></dd>
-          </div>
-        </dl>
       </div>
     </section>
 
+    <section class="section">
+      <div class="wrap split">
+        <div class="prose">
+          <p class="eyebrow">The need</p>
+          <h2>Many children cannot reach a classroom. The internet can reach them.</h2>
+          <p>Orphan Connect aims to connect orphans and vulnerable children all over the world with free web-based education. Many children around the world do not have access to learning because of lacking resources and a connection to the Internet. Orphan Connect exists to change that.</p>
+          <p>We build a network via satellite to provide Internet access, then use a wireless network and laptop computers and tablets so each child can learn English and mathematics and overcome disadvantages caused by missing parents and severe poverty.</p>
+          <div class="actions">
+            <a class="button" href="/online-learning">See what we provide</a>
+            <a class="button button-secondary" href="/about">Our Story</a>
+          </div>
+        </div>
+        <figure class="frame">
+          <img src="/assets/img/home-two-children.webp" width="1280" height="1298" alt="Two smiling children with their arms around each other" loading="lazy" decoding="async">
+          <figcaption>Children served by Orphan Connect</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What we provide</p>
+          <h2>Online education, built for remote places</h2>
+          <p>The program has four parts: satellite internet, a local wireless network, laptops and tablets, and web content for English and mathematics.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="num">1</span>
+            <h3>Satellite internet</h3>
+            <p>Install high-speed, low-latency broadband internet via satellites, so remote sites can come online.</p>
+          </article>
+          <article class="card">
+            <span class="num">2</span>
+            <h3>Wireless network</h3>
+            <p>Install a robust wireless local area network so children and teachers can connect on site.</p>
+          </article>
+          <article class="card">
+            <span class="num">3</span>
+            <h3>Laptops and tablets</h3>
+            <p>Provide laptops and tablets so each child has a way to open the lessons and learn.</p>
+          </article>
+          <article class="card">
+            <span class="num">4</span>
+            <h3>English and math</h3>
+            <p>Provide web content for English and mathematics, the subjects children study online.</p>
+          </article>
+        </div>
+        <p class="note">Curriculum source: <span class="placeholder">[Add the names of the English and mathematics web content or curriculum]</span></p>
+      </div>
+    </section>
+
+    <section class="section section-paper">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How children connect</p>
+          <h2>One remote place at a time</h2>
+          <p>The main barrier to the effective use of teaching materials is the technology — for example, poor access and slower downloading — rather than the design of the learning materials themselves.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="num">1</span>
+            <h3>Bring the connection</h3>
+            <p>Satellite broadband reaches places that lack ordinary internet service.</p>
+          </li>
+          <li class="step">
+            <span class="num">2</span>
+            <h3>Share it locally</h3>
+            <p>A wireless local network carries that connection to the room where children learn.</p>
+          </li>
+          <li class="step">
+            <span class="num">3</span>
+            <h3>Put a device in reach</h3>
+            <p>Laptops and tablets let each child open web-based lessons.</p>
+          </li>
+          <li class="step">
+            <span class="num">4</span>
+            <h3>Learn English and math</h3>
+            <p>Children use the web content to study English and mathematics.</p>
+          </li>
+        </ol>
+        <p class="note">Lesson format: <span class="placeholder">[Add how lessons are delivered: live classes, recorded lessons, or self-paced study]</span></p>
+      </div>
+    </section>
+
+    <figure class="photo-band">
+      <img src="/assets/img/gallery-09.webp" width="1200" height="780" alt="A large group of children and a few adults gathered in a narrow corridor" loading="lazy" decoding="async">
+      <figcaption>A large group of children gathered together</figcaption>
+    </figure>
+
+    <section class="section">
+      <div class="wrap split image-end">
+        <div class="prose">
+          <p class="eyebrow">Who teaches</p>
+          <h2>Teachers and children need support to learn online</h2>
+          <p>It is vital that teachers and children receive expert help with technical issues in the planning, design, and delivery of web-based learning programs. Orphan Connect provides technology for orphans in remote locations so they can learn and have a dream for the future.</p>
+          <p>Who leads the lessons: <span class="placeholder">[Add who teaches or mentors the children]</span></p>
+          <p>Where children connect: <span class="placeholder">[Add communities or countries where children connect]</span></p>
+          <div class="actions">
+            <a class="button" href="/contact">Ask about teaching</a>
+          </div>
+        </div>
+        <figure class="frame">
+          <img src="/assets/img/home-satellites.webp" width="600" height="512" alt="Illustration of satellites orbiting the Earth" loading="lazy" decoding="async">
+          <figcaption>Satellites that carry the internet connection</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-globe">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">At a glance</p>
+          <h2>The work, in brief</h2>
+          <p>Orphan Connect was established in 2000 and is based in Centreville, VA. English and mathematics are the subjects taught online.</p>
+        </div>
+        <div class="stat-row">
+          <div class="stat">
+            <strong>2000</strong>
+            <span>Year established</span>
+          </div>
+          <div class="stat">
+            <strong><span class="placeholder">[Add number of children served]</span></strong>
+            <span>Children served</span>
+          </div>
+          <div class="stat">
+            <strong>English &amp; math</strong>
+            <span>Subjects taught online</span>
+          </div>
+          <div class="stat">
+            <strong>Centreville, VA</strong>
+            <span>Home base</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faith">
+      <div class="wrap">
+        <p class="eyebrow">Faith foundation</p>
+        <h2>Education sits inside a Christian mission</h2>
+        <blockquote>
+          <p>Jesus says, “For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me… Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me.”</p>
+          <cite>Matthew 25</cite>
+        </blockquote>
+        <p>The mission of Orphan Connect is to provide abundant love of God to orphaned and vulnerable children by equipping each child for a fulfilling, independent Christian life in their community. We restore hope so that every child will experience God’s love and know Jesus as Savior.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The children</p>
+          <h2>Faces of the children this work is for</h2>
+          <p>These photographs show children connected with Orphan Connect, including children learning on tablets.</p>
+        </div>
+        <div class="mosaic">
+          <figure class="wide">
+            <img src="/assets/img/gallery-04.webp" width="1280" height="850" alt="Children seated in rows of white chairs, holding plates of food" loading="lazy" decoding="async">
+          </figure>
+          <figure>
+            <img src="/assets/img/gallery-10.webp" width="910" height="592" alt="A smiling child in a pink hooded shirt looks back toward the camera" loading="lazy" decoding="async">
+          </figure>
+          <figure>
+            <img src="/assets/img/gallery-07.webp" width="880" height="572" alt="Children seated together outdoors, several of them clapping" loading="lazy" decoding="async">
+          </figure>
+          <figure>
+            <img src="/assets/img/gallery-08.webp" width="763" height="496" alt="Three children sitting side by side and smiling toward the camera" loading="lazy" decoding="async">
+          </figure>
+          <figure>
+            <img src="/assets/img/home-meal.webp" width="687" height="764" alt="Children gathered around a large bowl, sharing a meal" loading="lazy" decoding="async">
+          </figure>
+          <figure class="wide">
+            <img src="/assets/img/gallery-03.webp" width="785" height="608" alt="A large group of children in school sweaters gathered outside" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="actions">
+          <a class="button button-secondary" href="/gallery">See the gallery</a>
+        </div>
+        <p class="note">Learning story: <span class="placeholder">[Add a child's learning story, with permission]</span></p>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Get involved</p>
+          <h2>Help children learn online</h2>
+          <p>There are three ways to stand with this work right now: volunteer, pray, or partner. Contact us and we will share the next step.</p>
+        </div>
+        <div class="involve-grid">
+          <article class="card">
+            <h3>Volunteer to tutor or mentor</h3>
+            <p>The community is invited to get involved. If you can help children learn, or support the people who teach them, write to us. How tutors serve: <span class="placeholder">[Add how volunteer tutors or mentors serve]</span></p>
+          </article>
+          <article class="card">
+            <h3>Pray</h3>
+            <p>Pray for the children, for the teachers, and for reliable internet and devices in remote places. Current prayer needs: <span class="placeholder">[Add current prayer needs]</span></p>
+          </article>
+          <article class="card">
+            <h3>Partner</h3>
+            <p>Churches, schools, and friends can partner with Orphan Connect. Tell us how you hope to help, and we will reply with the information that fits. Partner names: <span class="placeholder">[Add partner organizations, if any]</span></p>
+          </article>
+        </div>
+        <div class="actions">
+          <a class="button" href="/get-involved">Ways to get involved</a>
+          <a class="button button-secondary" href="/contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>Talk with Orphan Connect</h2>
+        <p>Centreville, VA · <a href="mailto:dcho@orphanconnect.org">dcho@orphanconnect.org</a> · <a href="tel:+17038818486">703-881-8486</a></p>
+        <div class="actions">
+          <a class="button button-light" href="/contact">Contact Us</a>
+          <a class="button button-ghost" href="/online-learning">Learn more</a>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="eyebrow">Orphan Connect</p>
-        <p>A Christian nonprofit in Centreville, VA, serving orphaned and vulnerable children.</p>
-        <a class="button" href="https://paypal.me/orphanconnect?country.x=US" target="_blank" rel="noopener noreferrer">Donate<span class="sr-only"> (opens PayPal in a new tab)</span></a>
+        <div class="footer-brand">
+          <img src="/assets/img/logo.webp" width="176" height="192" alt="">
+          <p class="eyebrow">Orphan Connect</p>
+        </div>
+        <p>A Christian nonprofit in Centreville, VA, bringing web-based education and the love of God to orphaned and vulnerable children.</p>
       </div>
       <div class="footer-contact">
         <p>Centreville, VA</p>
@@ -174,7 +314,8 @@
       <nav aria-label="Footer">
         <ul class="footer-nav">
           <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
+          <li><a href="/about">Our Story</a></li>
+          <li><a href="/online-learning">Online Learning</a></li>
           <li><a href="/gallery">Gallery</a></li>
           <li><a href="/get-involved">Get Involved</a></li>
           <li><a href="/contact">Contact</a></li>
@@ -185,5 +326,6 @@
       <p class="fine-print">© 2026 OrphanConnect</p>
     </div>
   </footer>
+  <script src="/assets/js/nav.js" defer></script>
 </body>
 </html>
